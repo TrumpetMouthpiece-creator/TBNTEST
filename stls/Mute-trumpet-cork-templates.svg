@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132.33mm" height="184.72mm" viewBox="0 0 132.33 184.72">
+<g transform="translate(0,0.00)">
+<path d="M 8.000,23.441 A 117.277 117.277 0 0 1 124.332,23.441 L 119.354,32.157 A 107.239 107.239 0 0 0 12.979,32.157 Z" fill="none" stroke="black" stroke-width="0.2"/>
+<line x1="8.0" y1="48.16" x2="58.0" y2="48.16" stroke="black" stroke-width="0.3"/>
+<text x="8.0" y="53.16" font-size="3.5">Check: this line must measure 50 mm</text>
+<text x="8.0" y="58.16" font-size="3.5">groove02: 1.5 mm material</text>
+</g>
+<g transform="translate(0,62.16)">
+<path d="M 8.000,23.042 A 114.250 114.250 0 0 1 121.330,23.042 L 116.351,31.759 A 104.212 104.212 0 0 0 12.979,31.759 Z" fill="none" stroke="black" stroke-width="0.2"/>
+<line x1="8.0" y1="47.76" x2="58.0" y2="47.76" stroke="black" stroke-width="0.3"/>
+<text x="8.0" y="52.76" font-size="3.5">Check: this line must measure 50 mm</text>
+<text x="8.0" y="57.76" font-size="3.5">groove07: 2.0 mm material</text>
+</g>
+<g transform="translate(0,123.92)">
+<path d="M 8.000,22.086 A 106.986 106.986 0 0 1 114.124,22.086 L 109.145,30.802 A 96.948 96.948 0 0 0 12.979,30.802 Z" fill="none" stroke="black" stroke-width="0.2"/>
+<line x1="8.0" y1="46.80" x2="58.0" y2="46.80" stroke="black" stroke-width="0.3"/>
+<text x="8.0" y="51.80" font-size="3.5">Check: this line must measure 50 mm</text>
+<text x="8.0" y="56.80" font-size="3.5">groove19: 3.2 mm material</text>
+</g>
+</svg>
