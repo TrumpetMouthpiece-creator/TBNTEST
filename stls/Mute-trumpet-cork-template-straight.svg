@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66.00mm" height="56.20mm" viewBox="0 0 66.00 56.20">
+<rect x="8.000" y="8.000" width="11.100" height="14.195" fill="none" stroke="black" stroke-width="0.2"/>
+<rect x="25.100" y="8.000" width="11.100" height="14.195" fill="none" stroke="black" stroke-width="0.2"/>
+<rect x="42.200" y="8.000" width="11.100" height="14.195" fill="none" stroke="black" stroke-width="0.2"/>
+<line x1="8.0" y1="30.20" x2="58.0" y2="30.20" stroke="black" stroke-width="0.3"/>
+<text x="8.0" y="35.20" font-size="3.5">Check: this line must measure 50 mm</text>
+<text x="8.0" y="40.20" font-size="3.5">straight: 3 pads, 3.2 mm cork, equally spaced, against the step</text>
+</svg>
